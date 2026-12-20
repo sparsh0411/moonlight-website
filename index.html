@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="moonlight">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MoonLight — Fine jewellery, re-lit</title>
+  <meta name="description" content="MoonLight is a small-batch fine jewellery house for people who collect moments. Recycled 18k gold, traceable stones and a little midnight magic.">
+  <meta name="theme-color" content="#7A1F2B">
+  <link rel="icon" type="image/svg+xml" href="assets/logo/moonlight-icon-color.svg">
+  <link rel="preload" href="assets/fonts/CormorantGaramond-normal-400-2fed1.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Manrope-normal-300_800-66cfc.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- Icon sprite -->
+<svg class="sprite" aria-hidden="true" width="0" height="0" style="position:absolute" focusable="false">
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 1.2c.9 6.5 3.4 9 9.8 9.8-6.4.8-8.9 3.3-9.8 9.8-.9-6.5-3.4-9-9.8-9.8C8.6 10.2 11.1 7.7 12 1.2z" fill="currentColor"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M10.5 2.5c.7 4.9 2.5 6.7 7.4 7.4-4.9.7-6.7 2.5-7.4 7.4-.7-4.9-2.5-6.7-7.4-7.4 4.9-.7 6.7-2.5 7.4-7.4z" fill="currentColor"/><circle cx="19" cy="18.5" r="1.6" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow-ne" viewBox="0 0 24 24"><path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5.5 8.5h13l1 11.5h-15l1-11.5zM9 8.5V6.5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.5l5 5L20 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8.5h16M4 15.5h11" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></symbol>
+  <symbol id="i-heart-fill" viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.2a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 7.5V12l3.2 2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-recycle" viewBox="0 0 32 32"><path d="M9.5 11.5A8.5 8.5 0 0 1 24 13.5M24 13.5v-5m0 5h-5M22.5 20.5A8.5 8.5 0 0 1 8 18.5M8 18.5v5m0-5h5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16" r="2.2" fill="currentColor"/></symbol>
+  <symbol id="i-gem" viewBox="0 0 32 32"><path d="M10 6.5h12l5.5 6.5L16 26 4.5 13 10 6.5zM4.5 13h23M10 6.5l3 6.5 3 13 3-13 3-6.5M13 13l3-6.5 3 6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></symbol>
+  <symbol id="i-hand" viewBox="0 0 32 32"><path d="M11 17V8.5a2.2 2.2 0 0 1 4.4 0V15m0-2.5a2.2 2.2 0 0 1 4.4 0V16m0-1.5a2.2 2.2 0 0 1 4.4 0v5.2c0 4.6-3 8.3-7.7 8.3-3.4 0-5.4-1.4-7.2-4.5l-3-5.2a2.1 2.1 0 0 1 3.5-2.3L11 19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-location" viewBox="0 0 24 24"><path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="9.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.6"/></symbol>
+</svg>
+
+<!-- Preloader -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <img class="preloader__mark" src="assets/logo/moonlight-icon-color.svg" alt="" width="72" height="72">
+    <p class="preloader__word">Moon<em>Light</em></p>
+    <div class="preloader__bar"><span id="preloaderBar"></span></div>
+    <p class="preloader__meta"><span>Fine jewellery, re-lit</span><span class="preloader__count" id="preloaderCount">00</span></p>
+  </div>
+</div>
+
+<!-- Custom cursor + stardust trail -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+<canvas class="trail-canvas" id="trailCanvas" aria-hidden="true"></canvas>
+
+<div class="scroll-progress" aria-hidden="true"><span id="scrollBar"></span></div>
+
+<!-- Navigation -->
+<header class="site-nav" id="siteNav">
+  <div class="nav-inner">
+    <a class="nav-brand" href="#top" aria-label="MoonLight — back to top">
+      <span class="nav-mark"><img src="assets/logo/moonlight-icon-color.svg" alt="" width="26" height="26"></span>
+      <span class="nav-word">Moon<em>Light</em></span>
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#story" data-nav>Story</a>
+      <a href="#collection" data-nav>The Edit</a>
+      <a href="#atelier" data-nav>Atelier</a>
+      <a href="#craft" data-nav>Craft</a>
+      <a href="#lab" data-nav>Light Lab</a>
+      <a href="#lookbook" data-nav>Lookbook</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn trail-toggle" id="trailToggle" type="button" aria-pressed="true" aria-label="Stardust cursor trail" title="Stardust trail on / off">
+        <svg width="18" height="18" aria-hidden="true"><use href="#i-sparkle"/></svg>
+      </button>
+      <button class="icon-btn box-toggle" id="boxToggle" type="button" aria-label="Open your jewellery box, 0 items">
+        <svg width="20" height="20" aria-hidden="true"><use href="#i-bag"/></svg>
+        <span class="box-count" id="boxCount" hidden>0</span>
+      </button>
+      <a class="btn btn-gold btn-small nav-cta" href="#booking">Book a fitting <svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <button class="icon-btn menu-toggle" id="menuToggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg width="22" height="22" aria-hidden="true"><use href="#i-menu"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu" hidden>
+  <div class="mobile-menu__top">
+    <span class="nav-brand"><span class="nav-mark"><img src="assets/logo/moonlight-icon-color.svg" alt="" width="24" height="24"></span><span class="nav-word">Moon<em>Light</em></span></span>
+    <button class="icon-btn" id="mobileClose" type="button" aria-label="Close menu"><svg width="22" height="22" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </div>
+  <nav class="mobile-links" aria-label="Mobile primary">
+    <a href="#story"><span>01</span>Story</a>
+    <a href="#collection"><span>02</span>The Edit</a>
+    <a href="#atelier"><span>03</span>Atelier</a>
+    <a href="#craft"><span>04</span>Craft</a>
+    <a href="#lab"><span>05</span>Light Lab</a>
+    <a href="#lookbook"><span>06</span>Lookbook</a>
+    <a href="#booking"><span>07</span>Book a fitting</a>
+  </nav>
+  <div class="mobile-menu__foot">
+    <p>Fine jewellery, re-lit. Lisbon &amp; everywhere after dark.</p>
+    <p class="mono">hello@moonlight.atelier</p>
+  </div>
+</div>
+
+<!-- Chapter dots -->
+<nav class="chapter-nav" id="chapterNav" aria-label="Chapter progress">
+  <a href="#top" class="chapter-link is-active" data-chapter="top" aria-label="Intro"><span class="chapter-label">Intro</span><span class="chapter-dot"></span></a>
+  <a href="#story" class="chapter-link" data-chapter="story" aria-label="The House"><span class="chapter-label">The House</span><span class="chapter-dot"></span></a>
+  <a href="#collection" class="chapter-link" data-chapter="collection" aria-label="The Edit"><span class="chapter-label">The Edit</span><span class="chapter-dot"></span></a>
+  <a href="#atelier" class="chapter-link" data-chapter="atelier" aria-label="The Atelier"><span class="chapter-label">The Atelier</span><span class="chapter-dot"></span></a>
+  <a href="#craft" class="chapter-link" data-chapter="craft" aria-label="Craft"><span class="chapter-label">Craft</span><span class="chapter-dot"></span></a>
+  <a href="#lab" class="chapter-link" data-chapter="lab" aria-label="The Light Lab"><span class="chapter-label">Light Lab</span><span class="chapter-dot"></span></a>
+  <a href="#lookbook" class="chapter-link" data-chapter="lookbook" aria-label="Lookbook"><span class="chapter-label">Lookbook</span><span class="chapter-dot"></span></a>
+  <a href="#booking" class="chapter-link" data-chapter="booking" aria-label="Book a fitting"><span class="chapter-label">Fitting</span><span class="chapter-dot"></span></a>
+</nav>
+
+<main id="main">
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top" data-section="top" aria-labelledby="heroTitle">
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+  <div class="hero-glow" id="heroGlow" aria-hidden="true"></div>
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow eyebrow--dark hero-eyebrow"><span class="pulse-dot" aria-hidden="true"></span>Fine jewellery, re-lit <span class="slash">/</span> Est. 2026</p>
+      <h1 class="hero-title" id="heroTitle" aria-label="Light, worn close.">
+        <span class="line"><span class="line-inner" style="--d:0">Light,</span></span>
+        <span class="line"><span class="line-inner" style="--d:1">worn</span></span>
+        <span class="line"><span class="line-inner" style="--d:2"><em>close.</em></span></span>
+      </h1>
+      <p class="hero-lead">MoonLight is a small-batch jewellery house for people who collect moments. Recycled 18k gold, hand-set stones, and a little midnight magic in every piece.</p>
+      <div class="hero-cta">
+        <a href="#collection" class="btn btn-gold btn-magnetic" data-magnetic><span>Explore the collection</span><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#atelier" class="btn btn-ghost btn-magnetic" data-magnetic><span class="btn-orb"><svg width="14" height="14" aria-hidden="true"><use href="#i-sparkle"/></svg></span><span>Design your own ring</span></a>
+      </div>
+      <ul class="hero-trust" aria-label="House facts">
+        <li><strong>18k</strong><span>Recycled gold</span></li>
+        <li><strong>20</strong><span>Pieces per batch</span></li>
+        <li><strong>&infin;</strong><span>Lifetime re-polish</span></li>
+      </ul>
+    </div>
+
+    <div class="hero-stage" id="heroStage" aria-label="A slowly orbiting showcase of three MoonLight pieces. Select a piece to preview it.">
+      <div class="stage-glow" aria-hidden="true"></div>
+      <svg class="orbit-text" viewBox="0 0 400 400" aria-hidden="true">
+        <defs><path id="orbitCircle" d="M200,200 m-172,0 a172,172 0 1,1 344,0 a172,172 0 1,1 -344,0"/></defs>
+        <text><textPath href="#orbitCircle" startOffset="0">MOONLIGHT &nbsp;&middot;&nbsp; FINE JEWELLERY AFTER HOURS &nbsp;&middot;&nbsp; EST. 2026 &nbsp;&middot;&nbsp; WORN CLOSE &nbsp;&middot;&nbsp; </textPath></text>
+      </svg>
+      <div class="stage-disc" data-depth="14">
+        <span class="stage-disc__ring" aria-hidden="true"></span>
+        <img src="assets/logo/moonlight-icon-color.svg" alt="MoonLight crescent M monogram" width="160" height="160">
+      </div>
+      <div class="stage-orbit-line" aria-hidden="true"></div>
+      <div class="orbit" id="orbit"></div>
+      <button class="stage-star stage-star--a" type="button" data-burst aria-label="Release a little stardust" data-depth="26"><svg width="26" height="26" aria-hidden="true"><use href="#i-sparkle"/></svg></button>
+      <button class="stage-star stage-star--b" type="button" data-burst aria-label="Release a little stardust" data-depth="36"><svg width="16" height="16" aria-hidden="true"><use href="#i-sparkle"/></svg></button>
+      <button class="stage-star stage-star--c" type="button" data-burst aria-label="Release a little stardust" data-depth="20"><svg width="12" height="12" aria-hidden="true"><use href="#i-sparkle"/></svg></button>
+      <div class="piece-chip" id="pieceChip" aria-live="polite">
+        <div class="piece-chip__copy">
+          <span class="piece-chip__label" id="pieceLabel">In focus</span>
+          <strong id="pieceName">Lune Solitaire</strong>
+          <span class="piece-chip__meta" id="pieceMeta">0.5ct diamond &middot; from $1,290</span>
+        </div>
+        <a href="#collection" class="piece-chip__link" id="pieceLink" data-jump-cat="rings" aria-label="See Lune Solitaire in The Edit"><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow-ne"/></svg></a>
+      </div>
+      <p class="stage-hint"><svg width="12" height="12" aria-hidden="true"><use href="#i-sparkle"/></svg> Pick a piece &middot; move your cursor to tilt the light</p>
+    </div>
+  </div>
+
+  <div class="wrap hero-foot">
+    <a href="#story" class="scroll-cue"><span class="scroll-cue__line" aria-hidden="true"></span><span>Scroll and wander</span></a>
+    <p class="hero-foot__note">Independent atelier <span class="slash">/</span> Lisbon <span class="slash">/</span> Small batches only</p>
+  </div>
+</section>
+
+
+<!-- ============================== MARQUEE ============================== -->
+<section class="marquee-band" aria-hidden="true">
+  <div class="marquee marquee--big">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span>Rings</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Necklaces</em></span><svg class="marquee__star"><use href="#i-star"/></svg><span>Earrings</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Bracelets</em></span><svg class="marquee__star"><use href="#i-star"/></svg><span>Signets</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Charms</em></span><svg class="marquee__star"><use href="#i-star"/></svg>
+      </div>
+      <div class="marquee__group">
+        <span>Rings</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Necklaces</em></span><svg class="marquee__star"><use href="#i-star"/></svg><span>Earrings</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Bracelets</em></span><svg class="marquee__star"><use href="#i-star"/></svg><span>Signets</span><svg class="marquee__star"><use href="#i-star"/></svg><span><em>Charms</em></span><svg class="marquee__star"><use href="#i-star"/></svg>
+      </div>
+    </div>
+  </div>
+  <div class="marquee marquee--small">
+    <div class="marquee__track">
+      <div class="marquee__group">
+        <span>Recycled 18k gold</span><span class="dot-sep"></span><span>Hand-finished in Lisbon</span><span class="dot-sep"></span><span>Traceable stones</span><span class="dot-sep"></span><span>Lifetime re-polishing</span><span class="dot-sep"></span><span>Complimentary gift wrap</span><span class="dot-sep"></span><span>Small batches of twenty</span><span class="dot-sep"></span>
+      </div>
+      <div class="marquee__group">
+        <span>Recycled 18k gold</span><span class="dot-sep"></span><span>Hand-finished in Lisbon</span><span class="dot-sep"></span><span>Traceable stones</span><span class="dot-sep"></span><span>Lifetime re-polishing</span><span class="dot-sep"></span><span>Complimentary gift wrap</span><span class="dot-sep"></span><span>Small batches of twenty</span><span class="dot-sep"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== STORY ============================== -->
+<section class="section story" id="story" data-section="story" aria-labelledby="storyTitle">
+  <div class="wrap">
+    <header class="section-head">
+      <p class="eyebrow" data-reveal><span class="eyebrow__num">01</span> The House</p>
+      <h2 class="section-title" id="storyTitle" data-reveal style="--d:1">Small objects of light,<br>for people who <em>notice.</em></h2>
+      <p class="section-lead" data-reveal style="--d:2">We make jewellery the slow way — a few dozen pieces at a time, drawn by hand, finished by people who know your name. Here is what that means in practice.</p>
+    </header>
+
+    <p class="word-reveal" id="storyWords">We believe jewellery should feel like a secret you carry in daylight. So we make pieces slowly — recycled gold, traceable stones, and silhouettes that stay quiet until the light finds them.</p>
+
+    <div class="story-grid">
+      <div class="story-copy">
+        <p data-reveal>MoonLight began in 2026 with a sketchbook, a borrowed bench and one question: what if fine jewellery felt less like a display case and more like a mood? Today every piece is still drawn by hand, cast in batches of twenty and finished by the same small team in our atelier.</p>
+        <p data-reveal style="--d:1">Nothing is mass-produced. Nothing is loud. Everything is made to be worn with a white tee on a Tuesday, or with silk at two in the morning. If it doesn't feel like you on an ordinary day, we don't make it.</p>
+        <p class="story-sign" data-reveal style="--d:2"><span class="story-sign__line"></span>The MoonLight Atelier</p>
+
+        <ul class="pillars" aria-label="Our promises">
+          <li class="pillar" data-reveal>
+            <span class="pillar__icon"><svg width="30" height="30" aria-hidden="true"><use href="#i-recycle"/></svg></span>
+            <div>
+              <h3>Recycled 18k gold</h3>
+              <p>Every gram of our gold is reclaimed and refined, so old light becomes new. Same lustre, far lighter footprint.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal style="--d:1">
+            <span class="pillar__icon"><svg width="30" height="30" aria-hidden="true"><use href="#i-gem"/></svg></span>
+            <div>
+              <h3>Stones with a paper trail</h3>
+              <p>Each diamond and coloured gem is traced to its source. No mystery, no compromise, no fine print.</p>
+            </div>
+          </li>
+          <li class="pillar" data-reveal style="--d:2">
+            <span class="pillar__icon"><svg width="30" height="30" aria-hidden="true"><use href="#i-hand"/></svg></span>
+            <div>
+              <h3>Twenty at a time</h3>
+              <p>Small batches mean we can check every setting, every clasp and every edge by hand before it is wrapped.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <div class="story-visual" aria-label="MoonLight stationery and packaging">
+        <figure class="story-figure story-figure--main" data-reveal>
+          <div class="reveal-media" data-parallax="0.07">
+            <img src="assets/mockups/postcard.webp" alt="MoonLight postcard with the crescent M logo resting on a cream envelope." width="1400" height="1400" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>Postcard No. 01</span> The first mark, printed on cotton stock.</figcaption>
+        </figure>
+        <figure class="story-figure story-figure--float" data-reveal style="--d:2">
+          <div class="reveal-media" data-parallax="-0.06">
+            <img src="assets/mockups/business-card-stack.webp" alt="A stack of cream MoonLight business cards with the horizontal logo." width="1400" height="1400" loading="lazy" decoding="async">
+          </div>
+          <figcaption><span>Calling cards</span> Letterpressed, 600gsm, impossible to throw away.</figcaption>
+        </figure>
+        <div class="spin-badge" aria-hidden="true">
+          <svg viewBox="0 0 160 160">
+            <defs><path id="badgeCircle" d="M80,80 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs>
+            <circle cx="80" cy="80" r="78" fill="none" stroke="currentColor" stroke-width="1"/>
+            <text><textPath href="#badgeCircle">HAND-FINISHED &nbsp;&middot;&nbsp; SMALL BATCH &nbsp;&middot;&nbsp; SINCE 2026 &nbsp;&middot;&nbsp; </textPath></text>
+            <path d="M80 66c1.2 8 4.5 11.3 12.5 12.5C84.5 79.7 81.2 83 80 91c-1.2-8-4.5-11.3-12.5-12.5C75.5 77.3 78.8 74 80 66z" fill="currentColor"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <dl class="stats" aria-label="MoonLight in numbers">
+      <div class="stat" data-reveal>
+        <dt>Recycled gold purity</dt>
+        <dd><span class="count" data-count="18">18</span><span class="stat__unit">k</span></dd>
+      </div>
+      <div class="stat" data-reveal style="--d:1">
+        <dt>Pieces per batch</dt>
+        <dd><span class="count" data-count="20">20</span></dd>
+      </div>
+      <div class="stat" data-reveal style="--d:2">
+        <dt>Days from sketch to box</dt>
+        <dd><span class="count" data-count="11">11</span></dd>
+      </div>
+      <div class="stat" data-reveal style="--d:3">
+        <dt>Average wearer rating</dt>
+        <dd><span class="count" data-count="4.9" data-decimals="1">4.9</span><span class="stat__unit">/5</span></dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<!-- ============================== COLLECTION ============================== -->
+<section class="section collection" id="collection" data-section="collection" aria-labelledby="collectionTitle">
+  <div class="wrap">
+    <header class="section-head section-head--split">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">02</span> The Edit</p>
+        <h2 class="section-title" id="collectionTitle" data-reveal style="--d:1">Choose your kind of <em>shine.</em></h2>
+      </div>
+      <div class="section-head__aside" data-reveal style="--d:2">
+        <p>Eight quiet icons, priced honestly and made to be layered. Filter by mood, hover for a closer look, then open any piece for its full story.</p>
+        <p class="collection-count" id="collectionCount" aria-live="polite">Showing 8 of 8 pieces</p>
+      </div>
+    </header>
+
+    <div class="filter-bar" role="group" aria-label="Filter pieces by category">
+      <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All <span>8</span></button>
+      <button class="filter-btn" type="button" data-filter="rings" aria-pressed="false">Rings <span>3</span></button>
+      <button class="filter-btn" type="button" data-filter="necklaces" aria-pressed="false">Necklaces <span>2</span></button>
+      <button class="filter-btn" type="button" data-filter="earrings" aria-pressed="false">Earrings <span>2</span></button>
+      <button class="filter-btn" type="button" data-filter="bracelets" aria-pressed="false">Bracelets <span>1</span></button>
+      <span class="filter-hint" aria-hidden="true"><svg width="13" height="13"><use href="#i-sparkle"/></svg> Cards tilt with your cursor</span>
+    </div>
+
+    <div class="product-grid" id="collectionGrid"></div>
+
+    <p class="collection-note" data-reveal><svg width="16" height="16" aria-hidden="true"><use href="#i-sparkle"/></svg> Every piece ships in recycled packaging with a travel pouch, a care card and a handwritten note. Complimentary shipping over $250.</p>
+  </div>
+</section>
+
+
+<!-- ============================== ATELIER / CONFIGURATOR ============================== -->
+<section class="section atelier" id="atelier" data-section="atelier" aria-labelledby="atelierTitle">
+  <div class="atelier-aura" aria-hidden="true"></div>
+  <div class="wrap">
+    <header class="section-head section-head--split section-head--dark">
+      <div>
+        <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__num">03</span> The Atelier</p>
+        <h2 class="section-title" id="atelierTitle" data-reveal style="--d:1">Build the ring that <em>means it.</em></h2>
+      </div>
+      <div class="section-head__aside" data-reveal style="--d:2">
+        <p>Start with the Luna Ring and make it yours: four metals, four stone cuts, five gems, an optional engraving and your exact size. Everything updates live — no page reloads, no guesswork.</p>
+        <p class="atelier-note"><svg width="14" height="14" aria-hidden="true"><use href="#i-clock"/></svg> Made to order in about 11 days. First resize is always on us.</p>
+      </div>
+    </header>
+
+    <div class="configurator">
+      <!-- Preview -->
+      <div class="config-preview" id="configPreview" data-reveal style="--metal-1:#FBEAAD;--metal-2:#E3BE5B;--metal-3:#B4882A;--metal-4:#FFF3C4;--gem-1:#FFFFFF;--gem-2:#D6E8FF;--gem-3:#8CA6CC;--gem-4:#F4FAFF;">
+        <div class="config-preview__top">
+          <span class="chip chip--glass">Luna Ring</span>
+          <span class="chip chip--live"><span class="pulse-dot" aria-hidden="true"></span>Live preview</span>
+        </div>
+
+        <div class="ring-wrap">
+          <svg id="ringSvg" class="ring-svg" viewBox="0 0 420 420" role="img" aria-labelledby="ringTitle ringDesc">
+            <title id="ringTitle">Your Luna Ring, live preview</title>
+            <desc id="ringDesc">A yellow gold ring with a round diamond.</desc>
+            <defs>
+              <linearGradient id="ringBand" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" style="stop-color:var(--metal-1)"/>
+                <stop offset=".24" style="stop-color:var(--metal-2)"/>
+                <stop offset=".52" style="stop-color:var(--metal-3)"/>
+                <stop offset=".76" style="stop-color:var(--metal-2)"/>
+                <stop offset="1" style="stop-color:var(--metal-4)"/>
+              </linearGradient>
+              <linearGradient id="ringCrown" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" style="stop-color:var(--metal-4)"/>
+                <stop offset=".45" style="stop-color:var(--metal-2)"/>
+                <stop offset="1" style="stop-color:var(--metal-3)"/>
+              </linearGradient>
+              <linearGradient id="ringGem" x1=".08" y1="0" x2=".92" y2="1">
+                <stop offset="0" style="stop-color:var(--gem-1)"/>
+                <stop offset=".5" style="stop-color:var(--gem-2)"/>
+                <stop offset="1" style="stop-color:var(--gem-3)"/>
+              </linearGradient>
+              <radialGradient id="ringHalo" cx=".5" cy=".5" r=".5">
+                <stop offset="0" stop-color="#F4D98A" stop-opacity=".34"/>
+                <stop offset="1" stop-color="#F4D98A" stop-opacity="0"/>
+              </radialGradient>
+              <radialGradient id="gemShine" cx=".3" cy=".25" r=".6">
+                <stop offset="0" stop-color="#fff" stop-opacity=".85"/>
+                <stop offset=".45" stop-color="#fff" stop-opacity=".12"/>
+                <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+              </radialGradient>
+              <filter id="ringBlur" x="-40%" y="-60%" width="180%" height="220%"><feGaussianBlur stdDeviation="9"/></filter>
+            </defs>
+
+            <circle cx="210" cy="216" r="178" fill="url(#ringHalo)"/>
+            <ellipse cx="210" cy="390" rx="96" ry="11" fill="#000" opacity=".55" filter="url(#ringBlur)"/>
+
+            <g class="ring-body">
+              <!-- band -->
+              <circle cx="210" cy="264" r="94" fill="none" stroke="url(#ringBand)" stroke-width="30"/>
+              <circle cx="210" cy="264" r="106.5" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1.4"/>
+              <circle cx="210" cy="264" r="79.5" fill="none" stroke="#000" stroke-opacity=".24" stroke-width="1.4"/>
+              <path d="M126 234 A 96 96 0 0 1 250 174" fill="none" stroke="#fff" stroke-opacity=".58" stroke-width="4.5" stroke-linecap="round"/>
+              <path d="M291 297 A 94 94 0 0 1 169 352" fill="none" stroke="#000" stroke-opacity=".24" stroke-width="4.5" stroke-linecap="round"/>
+
+              <!-- crown / gallery -->
+              <path d="M169 184 C169 152 185 132 210 132 C235 132 251 152 251 184 L239 196 L181 196 Z" fill="url(#ringCrown)" stroke="#000" stroke-opacity=".2" stroke-width="1.5"/>
+              <path d="M183 182 C191 164 229 164 237 182" fill="none" stroke="#fff" stroke-opacity=".42" stroke-width="2.5" stroke-linecap="round"/>
+
+              <!-- gem cuts -->
+              <g class="cut-shape" data-cut="round">
+                <circle cx="210" cy="108" r="37" fill="url(#ringGem)"/>
+                <polygon points="210,80 232,92 236,114 222,135 198,135 184,114 188,92" fill="#fff" opacity=".17"/>
+                <path d="M210 80 L188 92 L184 114 L198 135 L210 108 Z" fill="#fff" opacity=".15"/>
+                <path d="M174 108 H246 M210 71 V145 M186 84 L234 132 M234 84 L186 132" stroke="#fff" stroke-opacity=".42" stroke-width="1.3" fill="none"/>
+                <circle cx="210" cy="108" r="37" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+                <circle cx="210" cy="108" r="37" fill="url(#gemShine)"/>
+              </g>
+              <g class="cut-shape" data-cut="oval" hidden>
+                <ellipse cx="210" cy="108" rx="28" ry="40" fill="url(#ringGem)"/>
+                <ellipse cx="210" cy="108" rx="15" ry="24" fill="#fff" opacity=".2"/>
+                <path d="M210 68 V148 M182 108 H238 M190 82 L230 134 M230 82 L190 134" stroke="#fff" stroke-opacity=".42" stroke-width="1.3" fill="none"/>
+                <ellipse cx="210" cy="108" rx="28" ry="40" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+                <ellipse cx="210" cy="108" rx="28" ry="40" fill="url(#gemShine)"/>
+              </g>
+              <g class="cut-shape" data-cut="emerald" hidden>
+                <polygon points="190,70 230,70 241,82 241,134 230,146 190,146 179,134 179,82" fill="url(#ringGem)"/>
+                <polygon points="195,82 225,82 230,90 230,126 225,134 195,134 190,126 190,90" fill="#fff" opacity=".18"/>
+                <path d="M179 82 H241 M179 134 H241 M190 70 V146 M230 70 V146 M195 82 L225 134 M225 82 L195 134" stroke="#fff" stroke-opacity=".4" stroke-width="1.3" fill="none"/>
+                <polygon points="190,70 230,70 241,82 241,134 230,146 190,146 179,134 179,82" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+                <polygon points="190,70 230,70 241,82 241,134 230,146 190,146 179,134 179,82" fill="url(#gemShine)"/>
+              </g>
+              <g class="cut-shape" data-cut="pear" hidden>
+                <path d="M210 63 C221 83 240 102 240 120 A 30 30 0 1 1 180 120 C180 102 199 83 210 63 Z" fill="url(#ringGem)"/>
+                <path d="M210 63 C205 84 197 100 197 119 A 13 20 0 0 0 210 138 Z" fill="#fff" opacity=".2"/>
+                <path d="M210 63 V150 M180 120 H240 M193 94 L227 138 M227 94 L193 138" stroke="#fff" stroke-opacity=".4" stroke-width="1.3" fill="none"/>
+                <path d="M210 63 C221 83 240 102 240 120 A 30 30 0 1 1 180 120 C180 102 199 83 210 63 Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.6"/>
+                <path d="M210 63 C221 83 240 102 240 120 A 30 30 0 1 1 180 120 C180 102 199 83 210 63 Z" fill="url(#gemShine)"/>
+              </g>
+
+              <!-- prongs -->
+              <g fill="none" stroke="url(#ringCrown)" stroke-linecap="round">
+                <path d="M172 158 C170 130 178 112 190 99" stroke-width="8.5"/>
+                <path d="M248 158 C250 130 242 112 230 99" stroke-width="8.5"/>
+                <path d="M197 168 C196 150 202 136 206 132" stroke-width="6"/>
+                <path d="M223 168 C224 150 218 136 214 132" stroke-width="6"/>
+              </g>
+              <g fill="#fff" opacity=".5">
+                <circle cx="190" cy="99" r="2.6"/><circle cx="230" cy="99" r="2.6"/>
+              </g>
+
+              <!-- sparkles -->
+              <g class="ring-sparkles" fill="#fff">
+                <path class="ring-sparkle ring-sparkle--a" d="M296 78c1.5 10 5.5 14 15.5 15.5-10 1.5-14 5.5-15.5 15.5-1.5-10-5.5-14-15.5-15.5 10-1.5 14-5.5 15.5-15.5z" opacity=".9"/>
+                <path class="ring-sparkle ring-sparkle--b" d="M116 128c1 6.5 3.6 9.1 10.1 10.1-6.5 1-9.1 3.6-10.1 10.1-1-6.5-3.6-9.1-10.1-10.1 6.5-1 9.1-3.6 10.1-10.1z" opacity=".65"/>
+                <path class="ring-sparkle ring-sparkle--c" d="M320 302c.9 5.8 3.2 8.1 9 9-5.8.9-8.1 3.2-9 9-.9-5.8-3.2-8.1-9-9 5.8-.9 8.1-3.2 9-9z" opacity=".4"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <div class="ring-annot ring-annot--engrave">
+          <span>Inside the band</span>
+          <strong id="engraveNote">No engraving — clean and classic.</strong>
+        </div>
+        <div class="ring-annot ring-annot--metal">
+          <span>Finish</span>
+          <strong id="metalNote">Yellow Gold</strong>
+        </div>
+
+        <div class="size-ruler">
+          <div class="size-ruler__head"><span>Size guide</span><span class="size-ruler__label">Ring size <strong id="sizeOut">US 6.5</strong></span></div>
+          <div class="size-ruler__track"><span class="size-ruler__marker" id="sizeMarker"></span></div>
+          <div class="size-ruler__ticks" aria-hidden="true"><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span><span>10</span></div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <div class="config-controls" data-reveal style="--d:1">
+        <fieldset class="config-group">
+          <legend class="config-label"><span class="config-step">01</span><span class="config-title">Metal</span><span class="config-hint">Choose your warmth</span></legend>
+          <div class="swatch-row swatch-row--metal">
+            <button class="swatch swatch--metal is-active" type="button" data-metal="yellow" aria-pressed="true">
+              <span class="swatch__chip" style="--c1:#FBEAAD;--c2:#E3BE5B;--c3:#9C741F"></span>
+              <span class="swatch__name">Yellow Gold</span><span class="swatch__note">Included</span>
+            </button>
+            <button class="swatch swatch--metal" type="button" data-metal="rose" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#FBD8CE;--c2:#D79A89;--c3:#93594F"></span>
+              <span class="swatch__name">Rose Gold</span><span class="swatch__note">Included</span>
+            </button>
+            <button class="swatch swatch--metal" type="button" data-metal="white" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#FFFFFF;--c2:#D9DEE8;--c3:#8F97A8"></span>
+              <span class="swatch__name">White Gold</span><span class="swatch__note">+$30</span>
+            </button>
+            <button class="swatch swatch--metal" type="button" data-metal="platinum" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#F4F6FA;--c2:#B9C0CC;--c3:#6E7685"></span>
+              <span class="swatch__name">Platinum</span><span class="swatch__note">+$120</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <fieldset class="config-group">
+          <legend class="config-label"><span class="config-step">02</span><span class="config-title">Stone cut</span><span class="config-hint">Shape the sparkle</span></legend>
+          <div class="cut-row">
+            <button class="cut-btn is-active" type="button" data-cut="round" aria-pressed="true">
+              <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><circle cx="16" cy="16" r="9.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 6.5v19M6.5 16h19M9.2 9.2l13.6 13.6M22.8 9.2 9.2 22.8" stroke="currentColor" stroke-width="1" opacity=".55"/></svg>
+              <span>Round</span>
+            </button>
+            <button class="cut-btn" type="button" data-cut="oval" aria-pressed="false">
+              <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><ellipse cx="16" cy="16" rx="7.5" ry="11" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M16 5v22M8.5 16h15" stroke="currentColor" stroke-width="1" opacity=".55"/></svg>
+              <span>Oval</span>
+            </button>
+            <button class="cut-btn" type="button" data-cut="emerald" aria-pressed="false">
+              <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M11.5 5.5h9l5 5v11l-5 5h-9l-5-5v-11l5-5z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M11.5 5.5v21M20.5 5.5v21M6.5 16h19M11.5 5.5l9 21M20.5 5.5l-9 21" stroke="currentColor" stroke-width="1" opacity=".5"/></svg>
+              <span>Emerald</span>
+            </button>
+            <button class="cut-btn" type="button" data-cut="pear" aria-pressed="false">
+              <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path d="M16 4.5c4 6 8.5 10 8.5 15a8.5 8.5 0 0 1-17 0c0-5 4.5-9 8.5-15z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M16 4.5v23M7.5 19.5h17" stroke="currentColor" stroke-width="1" opacity=".55"/></svg>
+              <span>Pear</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <fieldset class="config-group">
+          <legend class="config-label"><span class="config-step">03</span><span class="config-title">Gemstone</span><span class="config-hint">Five moods of light</span></legend>
+          <div class="swatch-row swatch-row--gem">
+            <button class="swatch swatch--gem is-active" type="button" data-gem="diamond" aria-pressed="true">
+              <span class="swatch__chip" style="--c1:#FFFFFF;--c2:#DCEBFF;--c3:#8FA9CE"></span>
+              <span class="swatch__name">Diamond</span><span class="swatch__note">Included</span>
+            </button>
+            <button class="swatch swatch--gem" type="button" data-gem="ruby" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#FF9BB0;--c2:#C41B44;--c3:#630B23"></span>
+              <span class="swatch__name">Ruby</span><span class="swatch__note">+$90</span>
+            </button>
+            <button class="swatch swatch--gem" type="button" data-gem="emerald" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#8CE8BC;--c2:#10905A;--c3:#06422D"></span>
+              <span class="swatch__name">Emerald</span><span class="swatch__note">+$110</span>
+            </button>
+            <button class="swatch swatch--gem" type="button" data-gem="sapphire" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#9DBBFF;--c2:#264ABF;--c3:#111F60"></span>
+              <span class="swatch__name">Sapphire</span><span class="swatch__note">+$100</span>
+            </button>
+            <button class="swatch swatch--gem" type="button" data-gem="onyx" aria-pressed="false">
+              <span class="swatch__chip" style="--c1:#8B8594;--c2:#2C2732;--c3:#0B090D"></span>
+              <span class="swatch__name">Onyx</span><span class="swatch__note">+$40</span>
+            </button>
+          </div>
+        </fieldset>
+
+        <div class="config-group config-group--split">
+          <div class="engrave-field">
+            <label class="config-label" for="engraveInput"><span class="config-step">04</span><span class="config-title">Engraving</span><span class="config-hint">Optional &middot; +$25</span></label>
+            <div class="input-wrap">
+              <input type="text" id="engraveInput" name="engraving" maxlength="16" placeholder="e.g. sempre, 14.02" autocomplete="off" aria-describedby="engraveHelp engraveCount">
+              <span class="input-count" id="engraveCount">0/16</span>
+            </div>
+            <p class="field-help" id="engraveHelp">Up to 16 characters, hand-engraved inside the band. Leave empty for no engraving.</p>
+          </div>
+          <div class="size-field">
+            <label class="config-label" for="sizeRange"><span class="config-step">05</span><span class="config-title">Size</span><span class="config-hint" id="sizeHelp">US 4–10, half sizes</span></label>
+            <input type="range" id="sizeRange" name="size" min="4" max="10" step="0.5" value="6.5" aria-describedby="sizeHelp">
+          </div>
+        </div>
+
+        <div class="config-checkout">
+          <div class="config-checkout__copy">
+            <p class="config-summary" id="configSummary">Yellow Gold &middot; Round Diamond &middot; US 6.5</p>
+            <p class="config-breakdown" id="configBreakdown">Base $690 &middot; metal included &middot; stone included</p>
+          </div>
+          <p class="config-price" id="configPrice">$690</p>
+        </div>
+        <div class="config-actions">
+          <button class="btn btn-gold btn-block" id="configAdd" type="button"><span>Add to your box</span><svg width="18" height="18" aria-hidden="true"><use href="#i-bag"/></svg></button>
+          <a href="#booking" class="btn btn-ghost-dark btn-block">Or book a fitting to see it in person</a>
+        </div>
+        <p class="config-fineprint"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg> Handmade to order &middot; 60-day returns &middot; lifetime re-polishing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================== CRAFT ============================== -->
+<section class="section craft" id="craft" data-section="craft" aria-labelledby="craftTitle">
+  <div class="wrap craft-grid">
+    <div class="craft-intro">
+      <p class="eyebrow" data-reveal><span class="eyebrow__num">04</span> The Craft</p>
+      <h2 class="section-title" id="craftTitle" data-reveal style="--d:1">From pencil line to <em>little light.</em></h2>
+      <p class="section-lead" data-reveal style="--d:2">Eleven days, four pairs of hands and a stubborn refusal to rush. Open each step to see how a MoonLight piece is actually made.</p>
+
+      <div class="craft-card" data-reveal style="--d:3">
+        <span class="craft-card__num count" data-count="11">11</span>
+        <div>
+          <strong>Days, on average</strong>
+          <p>from approved sketch to wrapped box. Need it sooner? Rush orders can be ready in six — just ask.</p>
+        </div>
+      </div>
+      <p class="craft-quote" data-reveal style="--d:4">&ldquo;If we wouldn't wear it for a week straight, it doesn't leave the bench.&rdquo; <span>— Inês M., head goldsmith</span></p>
+    </div>
+
+    <div class="accordion" id="craftAccordion" data-reveal style="--d:1">
+      <div class="acc-item is-open">
+        <h3 class="acc-head">
+          <button class="acc-trigger" type="button" id="accBtn1" aria-expanded="true" aria-controls="accPanel1">
+            <span class="acc-num">01</span><span class="acc-title">The sketch</span><span class="acc-time">Day 01–02</span><span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="accPanel1" role="region" aria-labelledby="accBtn1">
+          <div class="acc-panel__inner">
+            <p>Every MoonLight piece begins as a pencil line in a pocket sketchbook. We draw twenty versions, live with them for a week, then pick the one that still feels right in the morning. The crescent keeps reappearing — on a signet, inside an O, hidden at the back of a hoop.</p>
+            <ul class="acc-meta"><li>Pencil on paper</li><li>20 studies per piece</li><li>Chosen by the whole team</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head">
+          <button class="acc-trigger" type="button" id="accBtn2" aria-expanded="false" aria-controls="accPanel2">
+            <span class="acc-num">02</span><span class="acc-title">The cast</span><span class="acc-time">Day 03–07</span><span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="accPanel2" role="region" aria-labelledby="accBtn2">
+          <div class="acc-panel__inner">
+            <p>Recycled 18k gold is melted, rolled and lost-wax cast in batches of twenty. Small batches let us weigh, inspect and re-cast anything that isn't perfect before it ever reaches a stone setter. The offcuts go straight back into the crucible.</p>
+            <ul class="acc-meta"><li>100% reclaimed gold</li><li>Batches of twenty</li><li>Every gram weighed</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head">
+          <button class="acc-trigger" type="button" id="accBtn3" aria-expanded="false" aria-controls="accPanel3">
+            <span class="acc-num">03</span><span class="acc-title">The setting</span><span class="acc-time">Day 08–10</span><span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="accPanel3" role="region" aria-labelledby="accBtn3">
+          <div class="acc-panel__inner">
+            <p>Stones are placed by hand under a microscope. Prongs are filed to a fraction of a millimetre, then tightened, checked and tightened again — so the only thing that moves is the sparkle. Each gem arrives with its provenance card, which we pass on to you.</p>
+            <ul class="acc-meta"><li>Hand-set under microscope</li><li>Traceable stones</li><li>Four-point inspection</li></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="acc-item">
+        <h3 class="acc-head">
+          <button class="acc-trigger" type="button" id="accBtn4" aria-expanded="false" aria-controls="accPanel4">
+            <span class="acc-num">04</span><span class="acc-title">The polish</span><span class="acc-time">Day 11</span><span class="acc-icon" aria-hidden="true"></span>
+          </button>
+        </h3>
+        <div class="acc-panel" id="accPanel4" role="region" aria-labelledby="accBtn4">
+          <div class="acc-panel__inner">
+            <p>A final ultrasonic bath, two rounds of hand-polishing and a last look under warm, cool and daylight lamps. Then the piece is stamped, wrapped in gold tissue and sent off with its own travel pouch — plus a lifetime promise to re-polish it whenever it needs a little more light.</p>
+            <ul class="acc-meta"><li>Hand-polished twice</li><li>Three-light final check</li><li>Lifetime re-finishing</li></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================== LIGHT LAB ============================== -->
+<section class="section lab" id="lab" data-section="lab" aria-labelledby="labTitle">
+  <div class="wrap">
+    <header class="section-head section-head--split">
+      <div>
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">05</span> The Light Lab</p>
+        <h2 class="section-title" id="labTitle" data-reveal style="--d:1">One identity, <em>many lights.</em></h2>
+      </div>
+      <div class="section-head__aside" data-reveal style="--d:2">
+        <p>Every colour on this page comes from four tokens: primary, accent, ink and paper. Try another mood to re-light the whole site instantly, then test the real logo files on paper, ink and burgundy.</p>
+      </div>
+    </header>
+
+    <div class="lab-subhead" data-reveal>
+      <h3>Mood experiments</h3>
+      <div class="lab-subhead__right">
+        <span class="mono">Live tokens &middot; applied everywhere</span>
+        <button class="link-btn" id="themeReset" type="button">Reset to House</button>
+      </div>
+    </div>
+
+    <div class="mood-row" role="group" aria-label="Choose a palette mood">
+      <button class="mood-btn is-active" type="button" data-theme-btn="moonlight" aria-pressed="true">
+        <span class="mood-btn__swatches" aria-hidden="true"><i style="--c:#7A1F2B"></i><i style="--c:#C9A227"></i><i style="--c:#F9F7F4"></i></span>
+        <span class="mood-btn__copy"><strong>House</strong><span>Burgundy &amp; gold</span></span>
+        <span class="mood-btn__check" aria-hidden="true"><svg width="14" height="14"><use href="#i-check"/></svg></span>
+      </button>
+      <button class="mood-btn" type="button" data-theme-btn="midnight" aria-pressed="false">
+        <span class="mood-btn__swatches" aria-hidden="true"><i style="--c:#24365F"></i><i style="--c:#D4AF63"></i><i style="--c:#F7F5F0"></i></span>
+        <span class="mood-btn__copy"><strong>Midnight</strong><span>Navy &amp; champagne</span></span>
+        <span class="mood-btn__check" aria-hidden="true"><svg width="14" height="14"><use href="#i-check"/></svg></span>
+      </button>
+      <button class="mood-btn" type="button" data-theme-btn="rose" aria-pressed="false">
+        <span class="mood-btn__swatches" aria-hidden="true"><i style="--c:#8C3D4C"></i><i style="--c:#C9906B"></i><i style="--c:#FBF6F2"></i></span>
+        <span class="mood-btn__copy"><strong>Ros&eacute;</strong><span>Wine &amp; bronze</span></span>
+        <span class="mood-btn__check" aria-hidden="true"><svg width="14" height="14"><use href="#i-check"/></svg></span>
+      </button>
+      <button class="mood-btn" type="button" data-theme-btn="forest" aria-pressed="false">
+        <span class="mood-btn__swatches" aria-hidden="true"><i style="--c:#21453A"></i><i style="--c:#D2B25F"></i><i style="--c:#F7F6F0"></i></span>
+        <span class="mood-btn__copy"><strong>Forest</strong><span>Emerald &amp; gold</span></span>
+        <span class="mood-btn__check" aria-hidden="true"><svg width="14" height="14"><use href="#i-check"/></svg></span>
+      </button>
+    </div>
+
+    <div class="lab-grid">
+      <div class="lab-card tokens-card" data-reveal>
+        <div class="lab-card__head"><h3>Core tokens</h3><span class="mono" id="themeLabel">House palette</span></div>
+        <div class="token-grid" id="tokenGrid">
+          <button class="token" type="button" data-token="brand" aria-label="Copy primary colour hex">
+            <span class="token__swatch" data-swatch="brand"></span>
+            <span class="token__body">
+              <span class="token__role">Primary</span>
+              <strong class="token__name" data-name="brand">Burgundy</strong>
+              <span class="token__hex" data-hex="brand">#7A1F2B</span>
+              <span class="token__meta" data-rgb="brand">RGB 122 31 43</span>
+              <span class="token__copy">Click to copy hex</span>
+            </span>
+          </button>
+          <button class="token" type="button" data-token="gold" aria-label="Copy accent colour hex">
+            <span class="token__swatch" data-swatch="gold"></span>
+            <span class="token__body">
+              <span class="token__role">Accent</span>
+              <strong class="token__name" data-name="gold">Moon gold</strong>
+              <span class="token__hex" data-hex="gold">#C9A227</span>
+              <span class="token__meta" data-rgb="gold">RGB 201 162 39</span>
+              <span class="token__copy">Click to copy hex</span>
+            </span>
+          </button>
+          <button class="token" type="button" data-token="ink" aria-label="Copy ink colour hex">
+            <span class="token__swatch" data-swatch="ink"></span>
+            <span class="token__body">
+              <span class="token__role">Ink</span>
+              <strong class="token__name" data-name="ink">Midnight ink</strong>
+              <span class="token__hex" data-hex="ink">#2D1218</span>
+              <span class="token__meta" data-rgb="ink">RGB 45 18 24</span>
+              <span class="token__copy">Click to copy hex</span>
+            </span>
+          </button>
+          <button class="token" type="button" data-token="paper" aria-label="Copy paper colour hex">
+            <span class="token__swatch" data-swatch="paper"></span>
+            <span class="token__body">
+              <span class="token__role">Paper</span>
+              <strong class="token__name" data-name="paper">Cotton paper</strong>
+              <span class="token__hex" data-hex="paper">#F9F7F4</span>
+              <span class="token__meta" data-rgb="paper">RGB 249 247 244</span>
+              <span class="token__copy">Click to copy hex</span>
+            </span>
+          </button>
+        </div>
+
+        <p class="lab-card__note">The brand book recommends a 60 / 25 / 10 / 5 balance: mostly paper, a quarter ink, a tenth primary, and just a breath of accent.</p>
+        <div class="balance" role="img" aria-label="Colour balance: 60 percent background, 25 percent text, 10 percent logo, 5 percent accent">
+          <div class="balance__bar" id="balanceBar">
+            <span class="balance__seg balance__seg--paper" style="--w:60" data-balance="paper"><b>60%</b><i>Background</i></span>
+            <span class="balance__seg balance__seg--ink" style="--w:25" data-balance="ink"><b>25%</b><i>Text</i></span>
+            <span class="balance__seg balance__seg--brand" style="--w:10" data-balance="brand"><b>10%</b><i>Logo</i></span>
+            <span class="balance__seg balance__seg--gold" style="--w:5" data-balance="gold"><b>5%</b><i>Accent</i></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="lab-card contrast-card" data-reveal style="--d:1">
+        <div class="lab-card__head"><h3>Contrast, checked live</h3><span class="mono">WCAG 2.1</span></div>
+        <ul class="contrast-list" id="contrastList">
+          <li class="contrast-row" data-pair="ink-paper">
+            <span class="contrast-row__demo" data-demo="ink-paper" aria-hidden="true">Aa</span>
+            <span class="contrast-row__copy"><strong>Ink on Paper</strong><span>Body copy and long reads</span></span>
+            <span class="contrast-row__score"><b class="contrast-ratio">16.2 : 1</b><em class="contrast-badge">AAA</em></span>
+          </li>
+          <li class="contrast-row" data-pair="brand-paper">
+            <span class="contrast-row__demo" data-demo="brand-paper" aria-hidden="true">Aa</span>
+            <span class="contrast-row__copy"><strong>Primary on Paper</strong><span>Buttons, links, labels</span></span>
+            <span class="contrast-row__score"><b class="contrast-ratio">9.5 : 1</b><em class="contrast-badge">AAA</em></span>
+          </li>
+          <li class="contrast-row" data-pair="paper-brand">
+            <span class="contrast-row__demo" data-demo="paper-brand" aria-hidden="true">Aa</span>
+            <span class="contrast-row__copy"><strong>Paper on Primary</strong><span>Dark sections and buttons</span></span>
+            <span class="contrast-row__score"><b class="contrast-ratio">9.5 : 1</b><em class="contrast-badge">AAA</em></span>
+          </li>
+          <li class="contrast-row" data-pair="gold-paper">
+            <span class="contrast-row__demo" data-demo="gold-paper" aria-hidden="true">Aa</span>
+            <span class="contrast-row__copy"><strong>Accent on Paper</strong><span>Decoration and large display only</span></span>
+            <span class="contrast-row__score"><b class="contrast-ratio">2.3 : 1</b><em class="contrast-badge">Decorative</em></span>
+          </li>
+        </ul>
+        <p class="lab-card__note" id="contrastNote">Contrast is recalculated the moment you switch moods — just like a real design system should.</p>
+      </div>
+    </div>
+
+    <!-- Logo playground -->
+    <div class="logo-lab">
+      <div class="logo-stage bg-paper" id="logoStage" data-reveal>
+        <div class="logo-stage__grid" id="logoGrid" aria-hidden="true"></div>
+        <img src="assets/logo/moonlight-stacked-color.svg" alt="MoonLight stacked colour logo" class="logo-stage__img" id="logoImg" width="448" height="390">
+        <span class="logo-stage__tag" id="logoTag">Paper &middot; Stacked colour</span>
+      </div>
+      <div class="logo-controls" data-reveal style="--d:1">
+        <p class="eyebrow"><span class="eyebrow__num">05b</span> Test the mark</p>
+        <h3>The same crescent,<br> <em>switched for the surface.</em></h3>
+        <p>Real lockups from the brand kit, shown on the three grounds the brand book specifies. Pick a ground and the right variant is chosen for you — or override it and see what breaks.</p>
+
+        <div class="logo-control">
+          <span class="logo-control__label" id="logoGroundLabel">Ground</span>
+          <div class="seg" role="group" aria-labelledby="logoGroundLabel">
+            <button class="seg__btn is-active" type="button" data-bg="paper" aria-pressed="true"><i style="--c:#F9F7F4" aria-hidden="true"></i>Paper</button>
+            <button class="seg__btn" type="button" data-bg="ink" aria-pressed="false"><i style="--c:#2D1218" aria-hidden="true"></i>Ink</button>
+            <button class="seg__btn" type="button" data-bg="brand" aria-pressed="false"><i style="--c:#7A1F2B" aria-hidden="true"></i>Primary</button>
+          </div>
+        </div>
+
+        <div class="logo-control">
+          <span class="logo-control__label" id="logoVarLabel">Lockup</span>
+          <div class="pill-row" role="group" aria-labelledby="logoVarLabel">
+            <button class="pill is-active" type="button" data-variant="auto" aria-pressed="true">Auto</button>
+            <button class="pill" type="button" data-variant="stacked-color" aria-pressed="false">Stacked colour</button>
+            <button class="pill" type="button" data-variant="horizontal-color" aria-pressed="false">Horizontal</button>
+            <button class="pill" type="button" data-variant="icon-color" aria-pressed="false">Icon</button>
+            <button class="pill" type="button" data-variant="wordmark-color" aria-pressed="false">Wordmark</button>
+            <button class="pill" type="button" data-variant="mono" aria-pressed="false">Mono</button>
+            <button class="pill" type="button" data-variant="reversed" aria-pressed="false">Reversed</button>
+          </div>
+        </div>
+
+        <div class="logo-control logo-control--range">
+          <label class="logo-control__label" for="logoSize">Size <output id="logoSizeOut" for="logoSize">180 px</output></label>
+          <input type="range" id="logoSize" min="96" max="300" step="4" value="180">
+        </div>
+
+        <label class="check" for="logoGridToggle">
+          <input type="checkbox" id="logoGridToggle">
+          <span class="check__box" aria-hidden="true"><svg width="12" height="12"><use href="#i-check"/></svg></span>
+          <span>Show clear-space guides</span>
+        </label>
+        <p class="logo-note" id="logoNote" aria-live="polite">Auto picked <strong>Stacked colour</strong> for the Paper ground.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================== LOOKBOOK ============================== -->
+<section class="section lookbook" id="lookbook" data-section="lookbook" aria-labelledby="lookTitle">
+  <div class="wrap">
+    <header class="section-head section-head--split section-head--dark">
+      <div>
+        <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__num">06</span> In the Wild</p>
+        <h2 class="section-title" id="lookTitle" data-reveal style="--d:1">The brand, out in <em>the world.</em></h2>
+      </div>
+      <div class="section-head__aside" data-reveal style="--d:2">
+        <p>From the box that arrives at your door to the icon on your home screen — ten real-world sightings of MoonLight. Open any tile for a closer look, then browse with the arrow keys.</p>
+      </div>
+    </header>
+
+    <div class="look-grid" id="lookGrid">
+      <button class="look-card" type="button" data-index="0" aria-label="Open The rigid box in the lookbook viewer">
+        <img src="assets/mockups/rigid-box.webp" alt="An open cream rigid box lined with gold tissue paper and sealed with a MoonLight sticker." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Packaging</span>
+        <span class="look-card__cap"><strong>The rigid box</strong><span>Gold tissue, a crescent seal, and a very good excuse to keep the box.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="1" aria-label="Open The social profile in the lookbook viewer">
+        <img src="assets/mockups/social.webp" alt="A phone showing the MoonLight social profile with a burgundy header and gold monogram." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Social</span>
+        <span class="look-card__cap"><strong>The social profile</strong><span>One icon, one voice. MoonLight on a phone, mid-scroll.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="2" aria-label="Open The carrier in the lookbook viewer">
+        <img src="assets/mockups/paper-shopping-bag.webp" alt="A cream paper shopping bag with burgundy handles and the gold MoonLight stacked logo." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Retail</span>
+        <span class="look-card__cap"><strong>The carrier</strong><span>A paper bag with burgundy handles and the stacked lockup in gold.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="3" aria-label="Open The digital flagship in the lookbook viewer">
+        <img src="assets/mockups/website.webp" alt="A laptop on a stone desk displaying the MoonLight jewellery storefront with a burgundy hero." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Digital</span>
+        <span class="look-card__cap"><strong>The digital flagship</strong><span>Burgundy hero, gold details and a gentle product edit.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="4" aria-label="Open The calling card in the lookbook viewer">
+        <img src="assets/mockups/business-card-stack.webp" alt="A stack of cream MoonLight business cards printed with the horizontal logo." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Stationery</span>
+        <span class="look-card__cap"><strong>The calling card</strong><span>Letterpressed cream stock — heavy enough to remember.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="5" aria-label="Open The mailer in the lookbook viewer">
+        <img src="assets/mockups/mailer-box.webp" alt="A white corrugated mailer box with the burgundy and gold MoonLight logo." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Packaging</span>
+        <span class="look-card__cap"><strong>The mailer</strong><span>A clean white box for pieces that travel light.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="6" aria-label="Open The signature tape in the lookbook viewer">
+        <img src="assets/mockups/packing-tape.webp" alt="A roll of white MoonLight packing tape unwinding across a burgundy surface." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Packaging</span>
+        <span class="look-card__cap"><strong>The signature tape</strong><span>Branded tape that turns every parcel into a small event.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="7" aria-label="Open The postcard in the lookbook viewer">
+        <img src="assets/mockups/postcard.webp" alt="A MoonLight postcard with a burgundy and gold logo on a cream card." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Stationery</span>
+        <span class="look-card__cap"><strong>The postcard</strong><span>A thank-you note that doubles as a bookmark.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="8" aria-label="Open The invitation in the lookbook viewer">
+        <img src="assets/mockups/envelope-and-note.webp" alt="A cream envelope and MoonLight note card resting on a burgundy background." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Stationery</span>
+        <span class="look-card__cap"><strong>The invitation</strong><span>Envelope and card set for private viewings and quiet announcements.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+      <button class="look-card" type="button" data-index="9" aria-label="Open The app icon in the lookbook viewer">
+        <img src="assets/mockups/mac-dock.webp" alt="The MoonLight app icon sitting in a macOS dock with other apps." width="1400" height="1400" loading="lazy" decoding="async">
+        <span class="look-card__shade" aria-hidden="true"></span>
+        <span class="look-card__tag">Digital</span>
+        <span class="look-card__cap"><strong>The app icon</strong><span>A crescent on burgundy, right at home in the dock.</span></span>
+        <span class="look-card__open" aria-hidden="true"><svg width="16" height="16"><use href="#i-arrow-ne"/></svg></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BOOKING ============================== -->
+<section class="section booking" id="booking" data-section="booking" aria-labelledby="bookingTitle">
+  <div class="booking-glow" aria-hidden="true"></div>
+  <div class="wrap booking-grid">
+    <div class="booking-copy">
+      <p class="eyebrow eyebrow--dark" data-reveal><span class="eyebrow__num">07</span> Private Fittings</p>
+      <h2 class="section-title" id="bookingTitle" data-reveal style="--d:1">Come find <em>your light.</em></h2>
+      <p class="section-lead" data-reveal style="--d:2">Book a 30-minute private fitting at the atelier, or over video if you'd rather stay in slippers. Try the full edit, talk stones and sizes, and leave with a plan — never a pressure sale.</p>
+
+      <ul class="booking-perks" data-reveal style="--d:3">
+        <li><span class="booking-perks__icon"><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg></span><div><strong>30 minutes, just for you</strong><span>The whole atelier and the full edit to yourself.</span></div></li>
+        <li><span class="booking-perks__icon"><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg></span><div><strong>Try, layer and compare</strong><span>From signets to the Luna Ring, in every metal.</span></div></li>
+        <li><span class="booking-perks__icon"><svg width="14" height="14" aria-hidden="true"><use href="#i-check"/></svg></span><div><strong>No pressure, ever</strong><span>Leave with a ring sizer and a handwritten wish list.</span></div></li>
+      </ul>
+
+      <div class="atelier-status" data-reveal style="--d:4">
+        <span class="atelier-status__icon"><svg width="18" height="18" aria-hidden="true"><use href="#i-clock"/></svg></span>
+        <div>
+          <strong>The Atelier</strong>
+          <span>14 Crescent Lane, Lisbon &middot; Mon–Sat, 11:00–19:00</span>
+          <span class="atelier-status__live" id="atelierStatus"><i aria-hidden="true"></i>Checking opening hours…</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="booking-card" data-reveal style="--d:2">
+      <form class="booking-form" id="bookingForm" novalidate>
+        <h3 class="booking-form__title">Request your fitting</h3>
+        <p class="booking-form__sub">Fields marked <span aria-hidden="true">*</span><span class="sr-only">with an asterisk</span> are required. This demo validates in your browser only.</p>
+
+        <div class="field">
+          <label for="bkName">Full name <span aria-hidden="true">*</span></label>
+          <input type="text" id="bkName" name="name" autocomplete="name" placeholder="Ada Lovelace" required aria-describedby="bkNameErr">
+          <p class="field-error" id="bkNameErr" role="alert"></p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <label for="bkEmail">Email <span aria-hidden="true">*</span></label>
+            <input type="email" id="bkEmail" name="email" autocomplete="email" inputmode="email" placeholder="you@example.com" required aria-describedby="bkEmailErr">
+            <p class="field-error" id="bkEmailErr" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="bkWhen">Preferred time</label>
+            <select id="bkWhen" name="when">
+              <option value="flexible">I'm flexible</option>
+              <option value="this-week">This week</option>
+              <option value="next-week">Next week</option>
+              <option value="weekend">A weekend</option>
+              <option value="video">Video call instead</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bkInterest">What are you drawn to?</label>
+          <select id="bkInterest" name="interest">
+            <option value="edit">Something from The Edit</option>
+            <option value="custom">A custom ring at the Atelier</option>
+            <option value="gifting">Gifting &amp; packaging</option>
+            <option value="care">Care, resizing or re-polishing</option>
+            <option value="curious">Just curious for now</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="bkNote">A note for us <span class="label-optional">Optional</span></label>
+          <textarea id="bkNote" name="note" rows="3" placeholder="Sizes, stones, a date you're working towards — anything that helps."></textarea>
+        </div>
+
+        <button class="btn btn-gold btn-block btn-submit" id="bkSubmit" type="submit">
+          <span class="btn-submit__label">Request my fitting</span>
+          <span class="btn-submit__spinner" aria-hidden="true"></span>
+          <svg class="btn-submit__icon" width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg>
+        </button>
+        <p class="booking-form__fine">We reply within one working day. No deposit needed.</p>
+      </form>
+
+      <div class="booking-success" id="bookingSuccess" tabindex="-1" hidden>
+        <span class="booking-success__icon" aria-hidden="true"><svg width="26" height="26"><use href="#i-check"/></svg></span>
+        <p class="eyebrow">Request received</p>
+        <h3 class="booking-success__title" id="bookingSuccessTitle">Thank you.</h3>
+        <p class="booking-success__copy" id="bookingSuccessCopy">Your fitting request is in. We'll reply within one working day with a few times that suit you.</p>
+        <div class="booking-success__recap" id="bookingSuccessRecap"></div>
+        <button class="btn btn-outline-dark" id="bkAgain" type="button">Book another fitting</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="assets/logo/moonlight-wordmark-color.svg" alt="MoonLight wordmark" class="footer-wordmark" width="477" height="204" loading="lazy" decoding="async">
+        <p>Fine jewellery, re-lit. Small-batch pieces made in Lisbon for people who collect moments.</p>
+        <p class="footer-brand__note"><svg width="13" height="13" aria-hidden="true"><use href="#i-sparkle"/></svg> Move your cursor slowly — the stardust follows.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#story">The House</a></li>
+            <li><a href="#collection">The Edit</a></li>
+            <li><a href="#atelier">The Atelier</a></li>
+            <li><a href="#craft">The Craft</a></li>
+            <li><a href="#lookbook">Lookbook</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#atelier">Custom rings</a></li>
+            <li><a href="#booking">Private fittings</a></li>
+            <li><a href="#lab">Brand &amp; press kit</a></li>
+            <li><a href="#craft">Care &amp; re-polishing</a></li>
+            <li><a href="#collection">Gifting &amp; packaging</a></li>
+          </ul>
+        </div>
+        <div class="footer-col footer-col--news">
+          <h3>The moon letter</h3>
+          <p>One thoughtful email a month: new pieces, studio notes, nothing noisy.</p>
+          <form class="news-form" id="newsForm" novalidate>
+            <label class="sr-only" for="newsEmail">Email address for the moon letter</label>
+            <input id="newsEmail" type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="newsMsg">
+            <button type="submit" aria-label="Subscribe to the moon letter"><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          </form>
+          <p class="news-msg" id="newsMsg" role="status"></p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MoonLight Atelier. Built from the MoonLight brand kit.</p>
+      <p class="footer-clock"><span class="pulse-dot" aria-hidden="true"></span>Lisbon <span id="clockTime">--:--</span></p>
+      <button class="footer-top-btn" id="toTop" type="button"><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow-up"/></svg>Back to top</button>
+    </div>
+  </div>
+</footer>
+</main>
+
+<!-- ============================== QUICK VIEW MODAL ============================== -->
+<div class="modal" id="productModal" hidden>
+  <div class="modal__backdrop" data-close-modal></div>
+  <div class="modal__dialog qv" role="dialog" aria-modal="true" aria-labelledby="qvName">
+    <button class="icon-btn modal__close" id="qvClose" type="button" aria-label="Close quick view"><svg width="22" height="22" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="qv__art" id="qvArt"></div>
+    <div class="qv__info">
+      <p class="eyebrow" id="qvCat">Rings</p>
+      <h2 class="qv__name" id="qvName">&mdash;</h2>
+      <p class="qv__price" id="qvPrice">&mdash;</p>
+      <p class="qv__desc" id="qvDesc"></p>
+      <ul class="qv__details" id="qvDetails"></ul>
+      <div class="qv__buy">
+        <div class="qty" role="group" aria-label="Quantity">
+          <button class="qty__btn" id="qvMinus" type="button" aria-label="Decrease quantity"><svg width="16" height="16" aria-hidden="true"><use href="#i-minus"/></svg></button>
+          <output class="qty__val" id="qvQty" aria-live="polite">1</output>
+          <button class="qty__btn" id="qvPlus" type="button" aria-label="Increase quantity"><svg width="16" height="16" aria-hidden="true"><use href="#i-plus"/></svg></button>
+        </div>
+        <button class="btn btn-gold btn-block" id="qvAdd" type="button"><span>Add to box</span><svg width="18" height="18" aria-hidden="true"><use href="#i-bag"/></svg></button>
+      </div>
+      <p class="qv__fine"><svg width="13" height="13" aria-hidden="true"><use href="#i-check"/></svg> Complimentary shipping over $250 &middot; 60-day returns &middot; gift wrapped</p>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== LOOKBOOK LIGHTBOX ============================== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Lookbook viewer" hidden>
+  <div class="lightbox__backdrop" data-lb-close></div>
+  <div class="lightbox__shell">
+    <button class="icon-btn lightbox__close" id="lbClose" type="button" aria-label="Close lookbook viewer"><svg width="22" height="22" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="icon-btn lightbox__nav lightbox__nav--prev" id="lbPrev" type="button" aria-label="Previous image"><svg width="22" height="22" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+    <figure class="lightbox__figure">
+      <div class="lightbox__imgwrap"><img id="lbImg" alt="" decoding="async"></div>
+      <figcaption>
+        <div>
+          <span class="look-card__tag lightbox__tag" id="lbTag">Social</span>
+          <h3 id="lbTitle"></h3>
+          <p id="lbDesc"></p>
+        </div>
+        <span class="lightbox__count mono" id="lbCount">01 / 10</span>
+      </figcaption>
+    </figure>
+    <button class="icon-btn lightbox__nav lightbox__nav--next" id="lbNext" type="button" aria-label="Next image"><svg width="22" height="22" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+  </div>
+</div>
+
+<!-- ============================== JEWELLERY BOX DRAWER ============================== -->
+<div class="box-backdrop" id="boxBackdrop" hidden></div>
+<aside class="box-drawer" id="boxDrawer" role="dialog" aria-modal="true" aria-labelledby="boxTitle" hidden>
+  <header class="box-drawer__head">
+    <div>
+      <p class="eyebrow">Reserved for you</p>
+      <h2 id="boxTitle">Your jewellery box <span id="boxTitleCount">(0)</span></h2>
+    </div>
+    <button class="icon-btn" id="boxClose" type="button" aria-label="Close your jewellery box"><svg width="22" height="22" aria-hidden="true"><use href="#i-close"/></svg></button>
+  </header>
+  <div class="box-drawer__body">
+    <div class="box-empty" id="boxEmpty">
+      <span class="box-empty__icon"><svg width="30" height="30" aria-hidden="true"><use href="#i-bag"/></svg></span>
+      <h3>Your box is waiting for a little light.</h3>
+      <p>Add a piece from The Edit, or design your own ring in the Atelier.</p>
+      <button class="btn btn-gold" id="boxEmptyCta" type="button">Explore The Edit <svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    </div>
+    <ul class="box-list" id="boxList"></ul>
+  </div>
+  <footer class="box-drawer__foot" id="boxFoot" hidden>
+    <div class="box-drawer__row"><span>Subtotal</span><strong id="boxSubtotal">$0</strong></div>
+    <p class="box-drawer__note">Complimentary shipping, gift wrap and a handwritten note are included.</p>
+    <button class="btn btn-gold btn-block" id="boxReserve" type="button"><span>Reserve this box</span><svg width="18" height="18" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+    <p class="box-drawer__fine">No payment taken here — we'll confirm everything together at your fitting.</p>
+  </footer>
+</aside>
+
+<div class="toasts" id="toasts" role="status" aria-live="polite" aria-atomic="false"></div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
+
